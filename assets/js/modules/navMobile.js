@@ -8,6 +8,9 @@ const menuToggle = document.getElementById("menuToggle");
 const navBackdrop = document.getElementById("navBackdrop");
 const siteNav = document.getElementById("siteNav");
 
+// Desktop layout = hamburger hidden; must match the 1180px breakpoint in responsive.css
+const desktopMq = window.matchMedia("(min-width: 1181px)");
+
 export function setNavOpen(open, { restoreFocus = false } = {}){
   if (!menuToggle || !navBackdrop) return;
 
@@ -40,9 +43,9 @@ export function initMobileNav(){
     }
   });
 
-  window.addEventListener("resize", () => {
-    if (window.innerWidth > 820 && root.classList.contains("nav-open")) {
-      setNavOpen(false);
-    }
-  }, { passive: true });
+  // Leaving the mobile layout: close the overlay (focus stays where it is,
+  // links remain in the inline desktop nav)
+  desktopMq.addEventListener("change", (e) => {
+    if (e.matches && root.classList.contains("nav-open")) setNavOpen(false);
+  });
 }
