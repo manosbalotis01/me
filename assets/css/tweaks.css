@@ -54,3 +54,17 @@
 @keyframes spin{
   to{ transform: rotate(360deg); }
 }
+/* Skip link: off-screen until focused */
+.skip-link{
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 100;
+  padding: 10px 14px;
+  background: var(--bg);
+  color: var(--fg);
+  border: 1px solid var(--fg);
+  font: 700 13px/1.2 var(--mono);
+  transform: translateY(-200%);
+}
+.skip-link:focus{ transform: none; }

@@ -17,6 +17,8 @@ export const i18n = {
   aria_menu_open:  { en: "Open menu",  el: "Άνοιγμα μενού"  },
   aria_menu_close: { en: "Close menu", el: "Κλείσιμο μενού" },
 
+  skip_link: { en: "Skip to content", el: "Μετάβαση στο περιεχόμενο" },
+
   // NAV
   nav_work:     { en: "Work",      el: "Έργα"         },
   nav_products: { en: "Products",  el: "Προϊόντα"     },

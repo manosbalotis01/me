@@ -1,6 +1,6 @@
 // Path: me/assets/js/modules/smoothAnchors.js
 
-import { root, mainEl, reduceMotion, scrollToSection } from "./env.js";
+import { root, mainEl, reduceMotion, scrollToSection, focusTarget } from "./env.js";
 import { setNavOpen } from "./navMobile.js";
 
 /**
@@ -34,6 +34,7 @@ function bootScrollPosition(){
 function scrollToTop(){
   if (!mainEl) return;
   mainEl.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+  focusTarget(mainEl);
 }
 
 export function initSmoothAnchors(){
@@ -46,6 +47,15 @@ export function initSmoothAnchors(){
       e.preventDefault();
       if (root.classList.contains("nav-open")) setNavOpen(false);
       history.pushState(null, "", location.pathname);
+      scrollToTop();
+    });
+  }
+
+  // Skip link → focus <main> and scroll to the top
+  const skipLink = document.querySelector("a.skip-link");
+  if (skipLink) {
+    skipLink.addEventListener("click", (e) => {
+      e.preventDefault();
       scrollToTop();
     });
   }

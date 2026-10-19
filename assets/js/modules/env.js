@@ -13,8 +13,16 @@ export function qsa(rootEl, sel){ return rootEl ? Array.from(rootEl.querySelecto
 export const getScrollTop = () => (mainEl ? mainEl.scrollTop : 0);
 export const getMaxScroll = () => (mainEl ? (mainEl.scrollHeight - mainEl.clientHeight) : 1);
 
+// Move keyboard/AT focus to an anchor target without triggering a jump
+export function focusTarget(target){
+  if (!target) return;
+  if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+  target.focus({ preventScroll: true });
+}
+
 export function scrollToSection(target){
   if (!target || !mainEl) return;
+  focusTarget(target);
   const headerOffset = 58;
   const targetTopInDoc = target.offsetTop;
   const top = Math.max(0, targetTopInDoc - headerOffset);
