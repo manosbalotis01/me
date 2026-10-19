@@ -19,6 +19,27 @@ export const i18n = {
 
   skip_link: { en: "Skip to content", el: "Μετάβαση στο περιεχόμενο" },
 
+  // FORM LABELS (screen-reader only)
+  lbl_name:    { en: "Name",    el: "Όνομα"   },
+  lbl_email:   { en: "Email",   el: "Email"   },
+  lbl_message: { en: "Message", el: "Μήνυμα"  },
+
+  // ARIA LABELS / ALT TEXT (data-i18n-aria, data-i18n-alt)
+  aria_brand_top:  { en: "Manos Balotis – back to top",  el: "Manos Balotis – αρχή σελίδας" },
+  aria_brand_home: { en: "Manos Balotis – home page",    el: "Manos Balotis – αρχική σελίδα" },
+  aria_nav_main:   { en: "Main navigation",   el: "Κύριο μενού" },
+  aria_nav_footer: { en: "Footer navigation", el: "Πλοήγηση υποσέλιδου" },
+  aria_intro:      { en: "Intro",             el: "Εισαγωγή" },
+  aria_privacy:    { en: "Privacy Policy",    el: "Πολιτική απορρήτου" },
+  aria_back_top:   { en: "Back to top",       el: "Επιστροφή στην κορυφή" },
+  aria_ora_login:     { en: "Ora login — coming soon",     el: "Σύνδεση στο Ora — σύντομα διαθέσιμη" },
+  aria_pinakas_login: { en: "Pinakas login — coming soon", el: "Σύνδεση στο Pinakas — σύντομα διαθέσιμη" },
+  alt_skyros:    { en: "Woodcarving business website preview", el: "Προεπισκόπηση του website της επιχείρησης ξυλογλυπτικής" },
+  alt_evrixoron: { en: "Evrixoron shop website preview",       el: "Προεπισκόπηση του ηλεκτρονικού καταστήματος Ευρύχωρον" },
+  alt_portfolio: { en: "Designer portfolio website preview",   el: "Προεπισκόπηση του portfolio σχεδιαστή" },
+  alt_obol:      { en: "Obol bills app website preview",       el: "Προεπισκόπηση του website της εφαρμογής Obol" },
+  alt_barbas:    { en: "Οι Ιστορίες του Μπάρμπα digital menu preview", el: "Προεπισκόπηση του ψηφιακού μενού Οι Ιστορίες του Μπάρμπα" },
+
   // NAV
   nav_work:     { en: "Work",      el: "Έργα"         },
   nav_products: { en: "Products",  el: "Προϊόντα"     },
@@ -487,6 +508,7 @@ export const i18n = {
 
 export function applyLang(lang){
   const l = (lang === "el") ? "el" : "en";
+  document.documentElement.lang = l;
 
   // Text nodes
   document.querySelectorAll("[data-i18n]").forEach(el => {
@@ -495,6 +517,16 @@ export function applyLang(lang){
     if (val == null) return;
     if (el.hasAttribute("data-i18n-html")) el.innerHTML = val;
     else el.textContent = val;
+  });
+
+  // Accessible names / alt text
+  document.querySelectorAll("[data-i18n-aria]").forEach(el => {
+    const val = i18n[el.dataset.i18nAria]?.[l];
+    if (val != null) el.setAttribute("aria-label", val);
+  });
+  document.querySelectorAll("[data-i18n-alt]").forEach(el => {
+    const val = i18n[el.dataset.i18nAlt]?.[l];
+    if (val != null) el.setAttribute("alt", val);
   });
 
   // Placeholders
