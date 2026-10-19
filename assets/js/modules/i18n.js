@@ -50,6 +50,9 @@ export const i18n = {
   err_email_invalid: { en: "Please enter a valid email address.", el: "Συμπλήρωσε μια έγκυρη διεύθυνση email." },
   err_message:       { en: "Please write a message.",          el: "Γράψε ένα μήνυμα." },
 
+  sr_new_tab: { en: " (opens in a new tab)", el: " (ανοίγει σε νέο tab)" },
+  aria_obol:  { en: "Obol (opens in a new tab)", el: "Obol (ανοίγει σε νέο tab)" },
+
   // NAV
   nav_work:     { en: "Work",      el: "Έργα"         },
   nav_products: { en: "Products",  el: "Προϊόντα"     },
