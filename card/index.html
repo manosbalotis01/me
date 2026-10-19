@@ -21,6 +21,12 @@
       min-height: 100svh;
     }
     .card-page{
+      /* reset the global <main> scroller styles (base.css) */
+      height: auto;
+      overflow: visible;
+      scroll-snap-type: none;
+      scrollbar-gutter: auto;
+      flex: 0 1 auto;
       width: 100%;
       max-width: 360px;
       padding: var(--pad);
@@ -66,9 +72,10 @@
 </head>
 
 <body>
-  <div class="card-page">
+  <main class="card-page">
     <div class="card-intro">
-      <div class="card-mark">&gt;MB_</div>
+      <h1 class="sr-only">Manos Balotis</h1>
+    <div class="card-mark" aria-hidden="true">&gt;MB_</div>
       <p class="card-tagline">Ιστοσελίδες, QR μενού, e-shop,<br />ψηφιακή παρουσία στο διαδίκτυο</p>
     </div>
 
@@ -105,7 +112,7 @@
         </a>
       </div>
     </div>
-  </div>
+  </main>
 </body>
 
 </html>
