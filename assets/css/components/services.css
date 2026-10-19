@@ -143,7 +143,7 @@ textarea{ height: 140px; resize: none; border-radius: 0; }
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 10px;
+  gap: 11px; /* 13px line + 11px = 24px pitch, so adjacent link hit areas don't overlap (WCAG 2.5.8) */
   min-width: 0;
 }
 .footcol h3{
