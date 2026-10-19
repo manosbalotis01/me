@@ -175,6 +175,10 @@ textarea{ height: 140px; resize: none; border-radius: 0; }
   font-size: 13px;
   letter-spacing: .02em;
   transition: color .22s var(--ease);
+  /* ≥24px hit area (WCAG 2.5.8) with the layout footprint unchanged:
+     padding grows the target, the negative margin cancels it out */
+  padding: 5.5px 0;
+  margin: -5.5px 0;
 }
 .footcol a:hover{ color: var(--fg); }
 .footalso{
@@ -186,7 +190,7 @@ textarea{ height: 140px; resize: none; border-radius: 0; }
   letter-spacing: .12em;
   text-transform: uppercase;
 }
-.footcol .footalso a{ display: inline-flex; }
+.footcol .footalso a{ display: inline-flex; padding: 2px 0; margin: -2px 0; }
 .footalso img{
   height: 20px;
   width: auto;
