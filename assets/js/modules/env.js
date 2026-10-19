@@ -20,9 +20,10 @@ export function focusTarget(target){
   target.focus({ preventScroll: true });
 }
 
-export function scrollToSection(target){
+// moveFocus: only true for user-initiated jumps (click / skip link), never on page load
+export function scrollToSection(target, { moveFocus = false } = {}){
   if (!target || !mainEl) return;
-  focusTarget(target);
+  if (moveFocus) focusTarget(target);
   const headerOffset = 58;
   const targetTopInDoc = target.offsetTop;
   const top = Math.max(0, targetTopInDoc - headerOffset);

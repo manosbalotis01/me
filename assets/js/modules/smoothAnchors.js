@@ -79,7 +79,7 @@ export function initSmoothAnchors(){
       // keep URL in sync
       history.pushState(null, "", id);
 
-      scrollToSection(target);
+      scrollToSection(target, { moveFocus: true });
 
       if (id === "#work") import('./workStepper.js').then(m => m.notifyJumpToWork()).catch(() => {});
     });
