@@ -40,8 +40,8 @@ export const i18n = {
   alt_obol:      { en: "Obol bills app website preview",       el: "Προεπισκόπηση του website της εφαρμογής Obol" },
   alt_barbas:    { en: "Οι Ιστορίες του Μπάρμπα digital menu preview", el: "Προεπισκόπηση του ψηφιακού μενού Οι Ιστορίες του Μπάρμπα" },
 
-  aria_lang_to_en: { en: "Switch language to English (EN)", el: "Αλλαγή γλώσσας σε English (EN)" },
-  aria_lang_to_el: { en: "Switch language to Greek (EL)",   el: "Αλλαγή γλώσσας σε Ελληνικά (EL)" },
+  aria_lang_to_en: { en: "Switch language to English", el: "Αλλαγή γλώσσας σε English" },
+  aria_lang_to_el: { en: "Switch language to Greek",   el: "Αλλαγή γλώσσας σε Ελληνικά" },
   aria_theme_to_dark:  { en: "Switch to dark theme",  el: "Εναλλαγή σε σκοτεινό θέμα" },
   aria_theme_to_light: { en: "Switch to light theme", el: "Εναλλαγή σε φωτεινό θέμα" },
 
@@ -562,7 +562,9 @@ export function applyLang(lang){
 
   // Language / theme toggle names (describe the action, follow the language)
   document.querySelectorAll("#langToggle, #langToggleDesktop").forEach(btn => {
-    btn.setAttribute("aria-label", i18n[l === "el" ? "aria_lang_to_en" : "aria_lang_to_el"][l]);
+    // Visible text is the target code (EN/EL); keep it in the name (WCAG 2.5.3)
+    const code = l === "el" ? "EN" : "EL";
+    btn.setAttribute("aria-label", `${code}: ${i18n[l === "el" ? "aria_lang_to_en" : "aria_lang_to_el"][l]}`);
   });
   const isDark = document.documentElement.getAttribute("data-theme") === "dark";
   document.querySelectorAll("#themeToggle, #themeToggleDesktop, #themeToggleMobile").forEach(btn => {
