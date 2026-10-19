@@ -107,7 +107,7 @@ input:focus-visible, textarea:focus-visible{
   box-shadow: inset 0 -2px 0 0 color-mix(in srgb, var(--fg) 45%, transparent);
 }
 input::placeholder, textarea::placeholder{
-  color: color-mix(in srgb, var(--muted) 70%, transparent);
+  color: var(--muted);
 }
 textarea{ height: 140px; resize: none; border-radius: 0; }
 
@@ -150,7 +150,6 @@ textarea{ height: 140px; resize: none; border-radius: 0; }
   font: 700 11px/1 var(--mono);
   letter-spacing: .12em;
   color: var(--muted);
-  opacity: .7;
 }
 .footcol p{
   margin: 0;
@@ -200,7 +199,6 @@ textarea{ height: 140px; resize: none; border-radius: 0; }
   font-size: 13px;
   text-transform: none;
   letter-spacing: .02em;
-  opacity: .6;
 }
 .footsoon em{
   font-style: normal;

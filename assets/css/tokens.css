@@ -14,7 +14,7 @@ html{
 :root{
   --bg: #f7f1e6;
   --fg: rgba(28,22,15,.92);
-  --muted: rgba(28,22,15,.58);
+  --muted: rgba(28,22,15,.64); /* ≥4.5:1 on --bg and --panel (WCAG AA) */
   --hairline: rgba(28,22,15,.12);
   --panel: rgba(28,22,15,.04);
 

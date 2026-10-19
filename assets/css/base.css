@@ -245,7 +245,8 @@ html.nav-open .menu-lines::after{ top: 6px; transform: rotate(-45deg); }
 .nav-login-item:last-child{ border-bottom: 0; }
 a.nav-login-item:hover{ background: var(--panel); }
 
-.nav-login-item--soon{ cursor: not-allowed; opacity: .7; }
+.nav-login-item--soon{ cursor: not-allowed; }
+.nav-login-item--soon .nav-login-brand{ color: var(--muted); }
 
 .nav-login-brand{
   display: inline-flex;
