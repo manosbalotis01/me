@@ -13,6 +13,10 @@ export const i18n = {
   theme_light: { en: "Light",   el: "Φωτεινό"  },
   theme_dark:  { en: "Dark",    el: "Σκοτεινό" },
 
+  // ARIA
+  aria_menu_open:  { en: "Open menu",  el: "Άνοιγμα μενού"  },
+  aria_menu_close: { en: "Close menu", el: "Κλείσιμο μενού" },
+
   // NAV
   nav_work:     { en: "Work",      el: "Έργα"         },
   nav_products: { en: "Products",  el: "Προϊόντα"     },
@@ -497,6 +501,13 @@ export function applyLang(lang){
     const val = i18n[key]?.[l];
     if (val != null) el.placeholder = val;
   });
+
+  // Menu toggle label follows the menu state
+  const menuBtn = document.getElementById("menuToggle");
+  if (menuBtn) {
+    const open = document.documentElement.classList.contains("nav-open");
+    menuBtn.setAttribute("aria-label", i18n[open ? "aria_menu_close" : "aria_menu_open"][l]);
+  }
 
   // lang label buttons
   document.querySelectorAll("#langLabel, #langToggle .label, #langToggleDesktop .label").forEach(el => {

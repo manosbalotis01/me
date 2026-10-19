@@ -1,20 +1,27 @@
 // Path: me/assets/js/modules/navMobile.js
 
 import { root, mainEl } from "./env.js";
+import { i18n } from "./i18n.js";
+import { currentLang } from "./state.js";
 
 const menuToggle = document.getElementById("menuToggle");
 const navBackdrop = document.getElementById("navBackdrop");
+const siteNav = document.getElementById("siteNav");
 
-export function setNavOpen(open){
+export function setNavOpen(open, { restoreFocus = false } = {}){
   if (!menuToggle || !navBackdrop) return;
 
   root.classList.toggle("nav-open", open);
   menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
-  menuToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  menuToggle.setAttribute("aria-label", i18n[open ? "aria_menu_close" : "aria_menu_open"][currentLang]);
   navBackdrop.hidden = !open;
 
   // lock the real scroller (main), not body
   if (mainEl) mainEl.style.overflow = open ? "hidden" : "";
+
+  // Keyboard users: move into the menu on open, back to the toggle on close
+  if (open) siteNav?.querySelector("a")?.focus();
+  else if (restoreFocus) menuToggle.focus();
 }
 
 export function initMobileNav(){
@@ -22,13 +29,15 @@ export function initMobileNav(){
 
   menuToggle.addEventListener("click", () => {
     const open = root.classList.contains("nav-open");
-    setNavOpen(!open);
+    setNavOpen(!open, { restoreFocus: true });
   });
 
-  navBackdrop.addEventListener("click", () => setNavOpen(false));
+  navBackdrop.addEventListener("click", () => setNavOpen(false, { restoreFocus: true }));
 
   window.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") setNavOpen(false);
+    if (e.key === "Escape" && root.classList.contains("nav-open")) {
+      setNavOpen(false, { restoreFocus: true });
+    }
   });
 
   window.addEventListener("resize", () => {

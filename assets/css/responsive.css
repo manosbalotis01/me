@@ -22,13 +22,19 @@
     transform: translateY(-10px);
     opacity: 0;
     pointer-events: none;
-    transition: transform .26s var(--ease), opacity .26s var(--ease);
+    /* Closed menu must leave the tab order / a11y tree; visibility flips
+       only after the fade-out finishes so the animation is unchanged. */
+    visibility: hidden;
+    transition: transform .26s var(--ease), opacity .26s var(--ease),
+                visibility 0s linear .26s;
   }
 
   html.nav-open nav.site-nav{
     transform: translateY(0);
     opacity: 1;
     pointer-events: auto;
+    visibility: visible;
+    transition-delay: 0s;
   }
 
   /* Solid overlay behind the open mobile menu so page content
