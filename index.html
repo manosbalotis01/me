@@ -598,18 +598,21 @@
         <p class="sub" data-i18n="contact_sub">Tell us about your project. We'll reply within 24 hours with the next
           steps.</p>
 
-        <form class="form" id="contactForm" autocomplete="on">
+        <form class="form" id="contactForm" autocomplete="on" novalidate>
           <div class="row">
             <label for="field-name" class="sr-only" data-i18n="lbl_name">Name</label>
             <input id="field-name" name="name" autocomplete="name" placeholder="Your name"
               data-i18n-placeholder="ph_name" required />
+            <span class="sr-only" id="err-name"></span>
             <label for="field-email" class="sr-only" data-i18n="lbl_email">Email</label>
             <input id="field-email" name="email" type="email" autocomplete="email" placeholder="Email"
               data-i18n-placeholder="ph_email" required />
+            <span class="sr-only" id="err-email"></span>
           </div>
           <label for="field-message" class="sr-only" data-i18n="lbl_message">Message</label>
           <textarea id="field-message" name="message" autocomplete="off" placeholder="What do you need?"
             data-i18n-placeholder="ph_message" required></textarea>
+          <span class="sr-only" id="err-message"></span>
           <button class="btn primary" type="submit" data-i18n="btn_send" data-i18n-html>Send <span class="arrow"
               aria-hidden="true">→</span></button>
           <div id="formStatus" aria-live="polite"></div>

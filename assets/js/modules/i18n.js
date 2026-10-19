@@ -45,6 +45,11 @@ export const i18n = {
   aria_theme_to_dark:  { en: "Switch to dark theme",  el: "Εναλλαγή σε σκοτεινό θέμα" },
   aria_theme_to_light: { en: "Switch to light theme", el: "Εναλλαγή σε φωτεινό θέμα" },
 
+  err_name:          { en: "Please enter your name.",          el: "Συμπλήρωσε το όνομά σου." },
+  err_email:         { en: "Please enter your email.",         el: "Συμπλήρωσε το email σου." },
+  err_email_invalid: { en: "Please enter a valid email address.", el: "Συμπλήρωσε μια έγκυρη διεύθυνση email." },
+  err_message:       { en: "Please write a message.",          el: "Γράψε ένα μήνυμα." },
+
   // NAV
   nav_work:     { en: "Work",      el: "Έργα"         },
   nav_products: { en: "Products",  el: "Προϊόντα"     },
