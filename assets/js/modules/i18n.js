@@ -25,8 +25,8 @@ export const i18n = {
   lbl_message: { en: "Message", el: "Μήνυμα"  },
 
   // ARIA LABELS / ALT TEXT (data-i18n-aria, data-i18n-alt)
-  aria_brand_top:  { en: "Manos Balotis (MB) – back to top",  el: "Manos Balotis (MB) – αρχή σελίδας" },
-  aria_brand_home: { en: "Manos Balotis (MB) – home page",    el: "Manos Balotis (MB) – αρχική σελίδα" },
+  aria_brand_top:  { en: "Manos Balotis – back to top",  el: "Manos Balotis – αρχή σελίδας" },
+  aria_brand_home: { en: "Manos Balotis – home page",    el: "Manos Balotis – αρχική σελίδα" },
   aria_nav_main:   { en: "Main navigation",   el: "Κύριο μενού" },
   aria_nav_footer: { en: "Footer navigation", el: "Πλοήγηση υποσέλιδου" },
   aria_intro:      { en: "Intro",             el: "Εισαγωγή" },
