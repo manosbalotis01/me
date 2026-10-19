@@ -21,8 +21,12 @@ export function typeHeroTitle(){
   // Read current rendered content (after i18n applied)
   const lines = (el.innerText || el.textContent || "").split("\n").map(s => s.trim());
 
-  // Clear
+  // Clear; the animated copy lives in an aria-hidden span (the h1 keeps its
+  // full-text aria-label, so screen readers never read a half-typed title)
   el.textContent = "";
+  const anim = document.createElement("span");
+  anim.setAttribute("aria-hidden", "true");
+  el.appendChild(anim);
 
   // caret
   const caret = document.createElement("span");
@@ -36,10 +40,10 @@ export function typeHeroTitle(){
     // rebuild HTML with <br/> between lines
     const before = lines.slice(0, line).join("<br/>");
 
-    if (before) el.innerHTML = `${before}<br/>${escapeHtml(curr)}`;
-    else el.innerHTML = escapeHtml(curr);
+    if (before) anim.innerHTML = `${before}<br/>${escapeHtml(curr)}`;
+    else anim.innerHTML = escapeHtml(curr);
 
-    el.appendChild(caret);
+    anim.appendChild(caret);
   }
 
   function tick(){

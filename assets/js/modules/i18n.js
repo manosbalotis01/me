@@ -239,8 +239,8 @@ export const i18n = {
 
   price_eshop_name: { en: "E-shop", el: "E-shop" },
   price_eshop_desc: {
-    en: "A full online store with product catalog, cart and checkout, ready to sell. E-shops are built with <span class=\"inline-brand\"><span class=\"prompt\">&gt;</span>Vitrina<span class=\"cursor\">_</span></span>.",
-    el: "Ένα πλήρες online κατάστημα με κατάλογο προϊόντων, καλάθι και ολοκλήρωση παραγγελίας, έτοιμο να πουλήσει. Τα e-shops υλοποιούνται με τη χρήση του <span class=\"inline-brand\"><span class=\"prompt\">&gt;</span>Vitrina<span class=\"cursor\">_</span></span>.",
+    en: "A full online store with product catalog, cart and checkout, ready to sell. E-shops are built with <span class=\"inline-brand\"><span class=\"prompt\" aria-hidden=\"true\">&gt;</span>Vitrina<span class=\"cursor\" aria-hidden=\"true\">_</span></span>.",
+    el: "Ένα πλήρες online κατάστημα με κατάλογο προϊόντων, καλάθι και ολοκλήρωση παραγγελίας, έτοιμο να πουλήσει. Τα e-shops υλοποιούνται με τη χρήση του <span class=\"inline-brand\"><span class=\"prompt\" aria-hidden=\"true\">&gt;</span>Vitrina<span class=\"cursor\" aria-hidden=\"true\">_</span></span>.",
   },
   price_eshop_onetime: { en: "from €800", el: "από €800" },
   price_eshop_monthly: { en: "€18",       el: "€18"       },
@@ -257,8 +257,8 @@ export const i18n = {
 
   price_booking_name: { en: "Booking system", el: "Σύστημα κρατήσεων" },
   price_booking_desc: {
-    en: "Online booking/reservations system powered by <span class=\"inline-brand\"><span class=\"prompt\">&gt;</span>Ora<span class=\"cursor\">_</span></span> and integrated into your website, so clients can book without a phone call.",
-    el: "Σύστημα online κρατήσεων με τη χρήση του <span class=\"inline-brand\"><span class=\"prompt\">&gt;</span>Ora<span class=\"cursor\">_</span></span>, ενσωματωμένο στο website σου, ώστε οι πελάτες να κλείνουν ραντεβού χωρίς τηλέφωνο.",
+    en: "Online booking/reservations system powered by <span class=\"inline-brand\"><span class=\"prompt\" aria-hidden=\"true\">&gt;</span>Ora<span class=\"cursor\" aria-hidden=\"true\">_</span></span> and integrated into your website, so clients can book without a phone call.",
+    el: "Σύστημα online κρατήσεων με τη χρήση του <span class=\"inline-brand\"><span class=\"prompt\" aria-hidden=\"true\">&gt;</span>Ora<span class=\"cursor\" aria-hidden=\"true\">_</span></span>, ενσωματωμένο στο website σου, ώστε οι πελάτες να κλείνουν ραντεβού χωρίς τηλέφωνο.",
   },
   price_booking_onetime: { en: "from €250 add-on",    el: "από €250 ως add-on" },
   price_booking_note:    { en: "No hosting required",  el: "Χωρίς hosting"      },
@@ -540,6 +540,10 @@ export function applyLang(lang){
     const val = i18n[key]?.[l];
     if (val != null) el.placeholder = val;
   });
+
+  // Hero title: full text for screen readers (the typewriter animates the visible copy)
+  const hero = document.getElementById("heroTitle");
+  if (hero) hero.setAttribute("aria-label", (i18n.hero_h1[l] || "").replace(/<br\s*\/?>/gi, " "));
 
   // Menu toggle label follows the menu state
   const menuBtn = document.getElementById("menuToggle");
