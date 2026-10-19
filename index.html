@@ -47,25 +47,25 @@
         <div class="nav-controls">
           <div class="nav-login" data-nav-login>
             <button class="toggle toggle--login nav-login-trigger" id="loginTriggerM" type="button"
-              aria-haspopup="true" aria-expanded="false" aria-controls="loginMenuM">
+              aria-expanded="false" aria-controls="loginMenuM">
               <span class="label" data-i18n="nav_login">Login</span>
               <span class="nav-login-caret" aria-hidden="true">▾</span>
             </button>
-            <div class="nav-login-menu" id="loginMenuM" role="menu" aria-labelledby="loginTriggerM" hidden>
-              <a class="nav-login-item" href="https://vitrina.manosbalotis.com" target="_blank"
-                rel="noopener noreferrer" role="menuitem">
+            <ul class="nav-login-menu" id="loginMenuM" hidden>
+              <li><a class="nav-login-item" href="https://vitrina.manosbalotis.com" target="_blank"
+                rel="noopener noreferrer">
                 <span class="nav-login-brand"><span class="prompt">&gt;</span>Vitrina<span class="cursor">_</span></span>
                 <span class="nav-login-status nav-login-status--live" data-i18n="products_status_live">Live</span>
-              </a>
-              <span class="nav-login-item nav-login-item--soon" role="menuitem" aria-disabled="true">
+              </a></li>
+              <li><span class="nav-login-item nav-login-item--soon">
                 <span class="nav-login-brand"><span class="prompt">&gt;</span>Ora<span class="cursor">_</span></span>
                 <span class="nav-login-status" data-i18n="products_status_soon">Coming soon</span>
-              </span>
-              <span class="nav-login-item nav-login-item--soon" role="menuitem" aria-disabled="true">
+              </span></li>
+              <li><span class="nav-login-item nav-login-item--soon">
                 <span class="nav-login-brand"><span class="prompt">&gt;</span>Pinakas<span class="cursor">_</span></span>
                 <span class="nav-login-status" data-i18n="products_status_soon">Coming soon</span>
-              </span>
-            </div>
+              </span></li>
+            </ul>
           </div>
           <button class="toggle" id="langToggle" type="button" aria-label="Toggle language">
             <span class="label" id="langLabel" aria-hidden="true">EN</span>
@@ -82,31 +82,31 @@
       <div class="rightnav">
         <div class="nav-login" data-nav-login>
           <button class="toggle toggle--login nav-login-trigger" id="loginTrigger" type="button"
-            aria-haspopup="true" aria-expanded="false" aria-controls="loginMenu">
+            aria-expanded="false" aria-controls="loginMenu">
             <span class="label" data-i18n="nav_login">Login</span>
             <span class="nav-login-caret" aria-hidden="true">▾</span>
           </button>
-          <div class="nav-login-menu" id="loginMenu" role="menu" aria-labelledby="loginTrigger" hidden>
-            <a class="nav-login-item" href="https://vitrina.manosbalotis.com" target="_blank"
-              rel="noopener noreferrer" role="menuitem">
+          <ul class="nav-login-menu" id="loginMenu" hidden>
+            <li><a class="nav-login-item" href="https://vitrina.manosbalotis.com" target="_blank"
+              rel="noopener noreferrer">
               <span class="nav-login-brand"><span class="prompt">&gt;</span>Vitrina<span class="cursor">_</span></span>
               <span class="nav-login-status nav-login-status--live" data-i18n="products_status_live">Live</span>
-            </a>
-            <span class="nav-login-item nav-login-item--soon" role="menuitem" aria-disabled="true">
+            </a></li>
+            <li><span class="nav-login-item nav-login-item--soon">
               <span class="nav-login-brand"><span class="prompt">&gt;</span>Ora<span class="cursor">_</span></span>
               <span class="nav-login-status" data-i18n="products_status_soon">Coming soon</span>
-            </span>
-            <span class="nav-login-item nav-login-item--soon" role="menuitem" aria-disabled="true">
+            </span></li>
+            <li><span class="nav-login-item nav-login-item--soon">
               <span class="nav-login-brand"><span class="prompt">&gt;</span>Pinakas<span class="cursor">_</span></span>
               <span class="nav-login-status" data-i18n="products_status_soon">Coming soon</span>
-            </span>
-          </div>
+            </span></li>
+          </ul>
         </div>
         <button class="toggle" id="langToggleDesktop" type="button" aria-label="Toggle language">
-          <span class="label">EN</span>
+          <span class="label" aria-hidden="true">EN</span>
         </button>
         <button class="toggle" id="themeToggleDesktop" type="button" aria-label="Toggle theme">
-          <span class="ico">☼</span>
+          <span class="ico" aria-hidden="true">☼</span>
         </button>
       </div>
     </div>

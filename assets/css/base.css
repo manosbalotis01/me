@@ -212,6 +212,9 @@ html.nav-open .menu-lines::after{ top: 6px; transform: rotate(-45deg); }
 }
 
 .nav-login-menu{
+  margin: 0;
+  padding: 0;
+  list-style: none;
   position: absolute;
   top: calc(100% + 10px);
   right: 0;
@@ -242,7 +245,7 @@ html.nav-open .menu-lines::after{ top: 6px; transform: rotate(-45deg); }
   border-bottom: 1px solid var(--hairline);
   transition: background .22s var(--ease);
 }
-.nav-login-item:last-child{ border-bottom: 0; }
+.nav-login-menu li:last-child > .nav-login-item{ border-bottom: 0; }
 a.nav-login-item:hover{ background: var(--panel); }
 
 .nav-login-item--soon{ cursor: not-allowed; }

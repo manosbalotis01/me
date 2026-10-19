@@ -1,10 +1,11 @@
 // Path: me/assets/js/modules/navLogin.js
 
 /**
- * Navbar "Login" dropdown listing the product logins (Vitrina, Ora).
+ * Navbar "Login" disclosure listing the product logins (Vitrina, Ora, Pinakas).
  * Lives alongside the language/theme toggles, so it is duplicated across
  * the desktop cluster (.rightnav) and the mobile overlay (.nav-controls).
- * Click-toggled; closes on outside click, Escape, or selecting an item.
+ * Click-toggled (aria-expanded); closes on outside click, Escape (focus returns
+ * to the button), or selecting an item.
  */
 export function initNavLogin(){
   const wraps = document.querySelectorAll("[data-nav-login]");
@@ -35,7 +36,7 @@ export function initNavLogin(){
       a.addEventListener("click", () => setOpen(false));
     });
 
-    instances.push({ wrap, setOpen });
+    instances.push({ wrap, trigger, setOpen });
   });
 
   function closeAll(){ instances.forEach(i => i.setOpen(false)); }
@@ -45,6 +46,9 @@ export function initNavLogin(){
   });
 
   window.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeAll();
+    if (e.key !== "Escape") return;
+    const openInst = instances.find(i => i.wrap.classList.contains("is-open"));
+    closeAll();
+    if (openInst) openInst.trigger.focus();
   });
 }

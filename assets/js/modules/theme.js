@@ -46,9 +46,7 @@ function applyTheme(theme){
     icon.textContent = isDark ? "☾" : "☼";
   });
 
-  unique(toggleBtns).forEach(btn => {
-    btn.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} theme`);
-  });
+  // Toggle aria-labels are localized and set in applyLang (i18n.js)
 
   // If a label isn't controlled by i18n, keep fallback text
   unique(themeLabels).forEach(label => {
