@@ -157,7 +157,7 @@ html.nav-open .menu-lines::after{ top: 6px; transform: rotate(-45deg); }
   font: 900 11px/1 var(--mono);
 }
 .toggle .label{
-  font: 700 11px/1 var(--mono);
+  font: 700 12px/1 var(--mono);
   letter-spacing: .10em;
   text-transform: uppercase;
 }
@@ -270,7 +270,7 @@ a.nav-login-item:hover{ background: var(--panel); }
   align-items: center;
   gap: 6px;
   color: var(--muted);
-  font: 700 9px/1 var(--mono);
+  font: 700 12px/1 var(--mono);
   letter-spacing: .12em;
   text-transform: uppercase;
   white-space: nowrap;
@@ -488,7 +488,7 @@ main > section.reveal-section.is-in{
   width: 100%;
   display:grid;
   gap: 18px;
-  padding: clamp(50px, 7vw, 104px) 0;
+  padding-block: clamp(50px, 7vw, 104px);
 }
 h1{
   margin:0;

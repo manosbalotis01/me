@@ -3,6 +3,76 @@
 /* Tweaks layer (intentionally minimal).
    Add section-by-section overrides here ONLY when needed. */
 
+/* Hover/focus accent: resolves to the ink foreground in both themes */
+
+/* Navigation and compact controls */
+nav a:hover,
+nav a.active{
+  color: var(--accent-ink);
+}
+
+nav a::after{
+  background: var(--accent);
+}
+
+.menu:hover,
+.toggle:hover,
+.nav-login.is-open .toggle--login{
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+
+/* Hero and section micro-labels */
+.kicker,
+.hero-meta .meta-line .mono,
+.work-feature-kicker{
+  color: var(--accent-ink);
+}
+
+/* Secondary CTA */
+.btn:not(.primary):hover{
+  color: var(--accent-ink);
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+
+/* Selected work */
+#work .work-card:hover,
+#work .work-card:focus-visible{
+  border-color: var(--accent);
+}
+
+#work .work-card:hover .work-arrow,
+#work .work-card:focus-visible .work-arrow,
+.work-row:hover .work-arrow{
+  color: var(--accent-ink);
+}
+
+#work .work-card:hover .work-sub,
+#work .work-card:focus-visible .work-sub{
+  color: var(--accent-ink);
+}
+
+.work-row:hover .work-cta{
+  color: var(--accent-ink);
+}
+
+/* Services, process markers and footer links */
+.svc-row:hover{
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+
+.svc-row:hover .svc-tag,
+.timeline-step:hover .timeline-marker{
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+
+.footcol a:hover,
+.footrow a:hover{
+  color: var(--accent-ink);
+}
+
 /* Back-to-top button */
 .back-to-top{
   position: fixed;
@@ -31,11 +101,13 @@
               background .26s var(--ease), border-color .26s var(--ease),
               color .26s var(--ease);
 }
+
 .back-to-top.is-visible{
   opacity: 1;
   transform: translateY(0);
   pointer-events: auto;
 }
+
 .back-to-top:hover{
   transform: translateY(-2px);
   background: var(--panel);
@@ -47,14 +119,17 @@
   opacity: .65;
   cursor: wait;
 }
+
 .btn.is-loading .arrow{
   display: inline-block;
   animation: spin .7s linear infinite;
 }
+
 @keyframes spin{
   to{ transform: rotate(360deg); }
 }
-/* Skip link: off-screen until focused */
+
+/* Skip link */
 .skip-link{
   position: fixed;
   top: 8px;
@@ -67,4 +142,58 @@
   font: 700 13px/1.2 var(--mono);
   transform: translateY(-200%);
 }
+
 .skip-link:focus{ transform: none; }
+/* Legal identifiers in footer (ΑΦΜ / ΓΕΜΗ) */
+.footlegal{
+  color: var(--muted);
+  white-space: nowrap;
+}
+@media (max-width: 420px){
+  .footlegal{
+    display: block;
+    margin-top: 4px;
+    white-space: normal;
+  }
+}
+
+/* Comfortable touch targets and a legible theme icon */
+.toggle, #themeToggle{ height: 44px; }
+.menu{ width: 44px; height: 44px; }
+.toggle .ico, #themeToggle .ico{ width: 22px; height: 22px; border: 0; font-size: 20px; }
+
+/* Obol wordmark is drawn for dark backgrounds */
+html:not([data-theme="dark"]) .footalso img{ filter: brightness(.34) saturate(1.5); }
+
+/* Contact is the header's main action */
+@media (min-width: 1181px){
+  header nav.site-nav a[href$="#contact"]{
+    padding: 11px 16px;
+    border-radius: var(--radius);
+    background: var(--fg);
+    color: var(--bg);
+  }
+  header nav.site-nav a[href$="#contact"]::after{ display:none; }
+}
+
+/* Shorter page on phones: swipeable work cards, tighter sections */
+@media (max-width: 640px){
+  section{ padding-block: 48px; }
+  #work .work-grid{
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 12px;
+    margin-inline: calc(-1 * var(--pad));
+    padding: 4px var(--pad) 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--pad);
+  }
+  #work .work-card{ width: 82%; scroll-snap-align: start; }
+}
+
+/* Long section hints wrap under the title instead of being clipped */
+@media (max-width: 640px){
+  .section-head{ flex-wrap: wrap; row-gap: 8px; }
+  .section-head .hint{ min-width: 0; white-space: normal; }
+}

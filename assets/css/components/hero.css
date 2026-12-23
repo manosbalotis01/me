@@ -13,7 +13,7 @@
   width: 100%;
   display:grid;
   gap: 18px;
-  padding: clamp(50px, 7vw, 104px) 0;
+  padding-block: clamp(50px, 7vw, 104px);
 }
 h1{
   margin:0;
@@ -103,7 +103,7 @@ h1{
   align-items:baseline;
 }
 .meta-line .mono{
-  font: 700 11px/1 var(--mono);
+  font: 700 12px/1 var(--mono);
   letter-spacing: .12em;
   text-transform: uppercase;
   min-width: 78px;
@@ -141,7 +141,7 @@ h1{
 @media (max-width: 768px){
   .hero-grid{
     gap: 16px;
-    padding: 36px 0 52px;
+    padding-block: 36px 52px;
   }
 
   h1{
@@ -186,6 +186,6 @@ h1{
 
   .meta-line .mono{
     min-width: 64px;
-    font-size: 10px;
+    font-size: 12px;
   }
 }

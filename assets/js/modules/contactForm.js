@@ -26,7 +26,10 @@ export function initContactForm(){
   form.addEventListener("input", (e) => {
     const input = e.target;
     const errEl = input?.name && document.getElementById(`err-${input.name}`);
-    if (errEl && input.getAttribute("aria-invalid") === "true") setFieldError(input, errEl, null);
+    if (errEl && input.getAttribute("aria-invalid") === "true") {
+      setFieldError(input, errEl, null);
+      if (!form.querySelector('[aria-invalid="true"]')) statusEl.textContent = "";
+    }
   });
 
   form.addEventListener("submit", async (e) => {
@@ -54,9 +57,18 @@ export function initContactForm(){
 
     if (firstInvalid) {
       statusEl.textContent = (currentLang === "el")
-        ? "Συμπλήρωσε όλα τα πεδία."
-        : "Please fill in all fields.";
+        ? "Έλεγξε τα σημειωμένα πεδία."
+        : "Please check the highlighted fields.";
       firstInvalid.focus();
+      return;
+    }
+
+    // Honeypot: people never see this field, so a value means a bot. Drop silently.
+    if (form.elements["hp_url"]?.value) {
+      form.reset();
+      statusEl.textContent = (currentLang === "el")
+        ? "Το μήνυμα στάλθηκε επιτυχώς."
+        : "Message sent successfully.";
       return;
     }
 

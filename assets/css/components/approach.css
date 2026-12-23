@@ -45,7 +45,7 @@
   place-items: center;
   border: 1px solid var(--hairline);
   background: var(--bg);
-  font: 700 11px/1 var(--mono);
+  font: 700 12px/1 var(--mono);
   letter-spacing: .08em;
   color: var(--muted);
   transition: color .26s var(--ease), border-color .26s var(--ease);
@@ -80,7 +80,7 @@
   .timeline-marker{
     width: 36px;
     height: 36px;
-    font-size: 10px;
+    font-size: 12px;
   }
   .timeline-body{ padding-top: 7px; }
 }

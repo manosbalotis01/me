@@ -72,8 +72,8 @@ export const i18n = {
     el: "Websites που φέρνουν πελάτες.<br/>Χτισμένα με σαφήνεια.",
   },
   hero_sub: {
-    en: "We design and build modern websites that help your business stand out, get found online, and turn visitors into customers.",
-    el: "Σχεδιάζουμε και κατασκευάζουμε σύγχρονα websites που βοηθούν την επιχείρησή σας να ξεχωρίσει, να βρεθεί online και να μετατρέπει επισκέπτες σε πελάτες.",
+    en: "I design and build modern websites that help your business stand out, get found online, and turn visitors into customers.",
+    el: "Σχεδιάζω και κατασκευάζω σύγχρονα websites που βοηθούν την επιχείρησή σου να ξεχωρίσει, να βρεθεί online και να μετατρέπει επισκέπτες σε πελάτες.",
   },
 
   cta_work: {
@@ -108,10 +108,13 @@ export const i18n = {
 
   // PRODUCTS
   products_title: { en: "Products",              el: "Προϊόντα"                          },
-  products_hint:  { en: "Tools we build and run", el: "Εργαλεία που φτιάχνουμε και τρέχουμε" },
+  products_hint: {
+    en: "Tools I build and run",
+    el: "Εργαλεία που φτιάχνω και τρέχω",
+  },
   products_intro: {
-    en: "Beyond client websites, we build and operate our own software — ready-made tools you can plug into your business without building anything from scratch.",
-    el: "Πέρα από websites για πελάτες, φτιάχνουμε και λειτουργούμε το δικό μας λογισμικό — έτοιμα εργαλεία που συνδέεις στην επιχείρησή σου, χωρίς να χτίσεις κάτι από την αρχή.",
+    en: "Beyond client websites, I build my own software: ready-made tools for your business, with nothing to develop from scratch.",
+    el: "Πέρα από websites, φτιάχνω και δικά μου εργαλεία, έτοιμα να μπουν στην επιχείρησή σου.",
   },
 
   products_status_live: { en: "Live",        el: "Ενεργό"   },
@@ -122,8 +125,8 @@ export const i18n = {
     el: "Διαχειρίσου τα προϊόντα σου, παντού με μία κίνηση",
   },
   vitrina_desc: {
-    en: "A single, simple dashboard to manage your whole product catalog — prices, photos, categories and stock. Update once, and your e-shop stays in sync automatically. Built for shops that want control without the hassle.",
-    el: "Ένα απλό, ενιαίο dashboard για να διαχειρίζεσαι ολόκληρο τον κατάλογό σου — τιμές, φωτογραφίες, κατηγορίες και αποθέματα. Το ενημερώνεις μία φορά και το e-shop σου συγχρονίζεται αυτόματα. Φτιαγμένο για καταστήματα που θέλουν έλεγχο χωρίς κόπο.",
+    en: "One dashboard for prices, photos, categories and stock. Update once and your e-shop stays in sync.",
+    el: "Ένα dashboard για τιμές, φωτογραφίες, κατηγορίες και αποθέματα. Ενημερώνεις μία φορά και το e-shop συγχρονίζεται.",
   },
   vitrina_tag1: { en: "Product catalog", el: "Κατάλογος προϊόντων" },
   vitrina_tag2: { en: "Live stock",      el: "Ζωντανό απόθεμα"     },
@@ -142,8 +145,8 @@ export const i18n = {
     el: "Κρατήσεις, χωρίς ατέλειωτα τηλέφωνα",
   },
   ora_desc: {
-    en: "An online booking system that lets your clients reserve a time on their own, day or night — no phone calls, no double-bookings. You see every appointment in one clear calendar. Ideal for salons, studios, clinics and services.",
-    el: "Ένα σύστημα online κρατήσεων που αφήνει τους πελάτες σου να κλείνουν ώρα μόνοι τους, μέρα ή νύχτα — χωρίς τηλέφωνα, χωρίς διπλές κρατήσεις. Βλέπεις κάθε ραντεβού σε ένα ξεκάθαρο ημερολόγιο. Ιδανικό για κομμωτήρια, studios, ιατρεία και υπηρεσίες.",
+    en: "Your clients book a time on their own, day or night. You see every appointment in one calendar.",
+    el: "Οι πελάτες σου κλείνουν ώρα μόνοι τους, μέρα ή νύχτα. Βλέπεις κάθε ραντεβού σε ένα ημερολόγιο.",
   },
   ora_tag1: { en: "Online booking", el: "Online κρατήσεις" },
   ora_tag2: { en: "Calendar",       el: "Ημερολόγιο"        },
@@ -154,8 +157,8 @@ export const i18n = {
     el: "Το ψηφιακό σου μενού, διαχειρισμένο σε ένα σημείο",
   },
   pinakas_desc: {
-    en: "A management panel for digital menus. Add your dishes, prices and categories, and Pinakas automatically generates your menu website and a ready-to-print QR code. Update once, and your menu is always current. Built for restaurants, cafés and tavernas.",
-    el: "Ένα panel διαχείρισης για ψηφιακά μενού. Προσθέτεις πιάτα, τιμές και κατηγορίες και το Pinakas δημιουργεί αυτόματα την ιστοσελίδα του μενού σου και ένα QR έτοιμο για εκτύπωση. Το ενημερώνεις μία φορά και το μενού σου είναι πάντα ενημερωμένο. Φτιαγμένο για εστιατόρια, καφέ και ταβέρνες.",
+    en: "Add your dishes and prices and get a menu website with a ready-to-print QR code.",
+    el: "Προσθέτεις πιάτα και τιμές και παίρνεις ιστοσελίδα μενού με QR έτοιμο για εκτύπωση.",
   },
   pinakas_tag1: { en: "Digital menu",      el: "Ψηφιακό μενού"       },
   pinakas_tag2: { en: "Auto website & QR", el: "Αυτόματο site & QR"  },
@@ -212,6 +215,9 @@ export const i18n = {
   pricing_group_addons: { en: "Add-ons & Services",  el: "Add-ons & Υπηρεσίες"      },
 
   price_label_onetime: { en: "One-time",    el: "Εφάπαξ"       },
+  price_vat_note: { en: "Prices do not include VAT.", el: "Οι τιμές δεν περιλαμβάνουν ΦΠΑ." },
+  price_label_seo_monthly: { en: "Monthly", el: "Ανά μήνα" },
+  price_label_seo_yearly:  { en: "Yearly",  el: "Ανά έτος" },
   price_label_monthly: { en: "Hosting /mo", el: "Hosting /μήνα" },
   price_label_yearly:  { en: "Hosting /yr", el: "Hosting /έτος" },
 
@@ -259,7 +265,7 @@ export const i18n = {
     en: "A digital business card / link-in-bio page — works standalone or as an add-on to your website.",
     el: "Ψηφιακή επαγγελματική κάρτα / bio link σελίδα — λειτουργεί αυτόνομα ή ως add-on στο website σου.",
   },
-  price_card_onetime: { en: "€80 standalone or add-on", el: "€80 αυτόνομα ή ως add-on" },
+  price_card_onetime: { en: "€80", el: "€80" },
   price_card_monthly: { en: "€5",                       el: "€5"                       },
   price_card_yearly:  { en: "€50",                      el: "€50"                      },
 
@@ -268,7 +274,7 @@ export const i18n = {
     en: "Online booking/reservations system powered by <span class=\"inline-brand\"><span class=\"prompt\" aria-hidden=\"true\">&gt;</span>Ora<span class=\"cursor\" aria-hidden=\"true\">_</span></span> and integrated into your website, so clients can book without a phone call.",
     el: "Σύστημα online κρατήσεων με τη χρήση του <span class=\"inline-brand\"><span class=\"prompt\" aria-hidden=\"true\">&gt;</span>Ora<span class=\"cursor\" aria-hidden=\"true\">_</span></span>, ενσωματωμένο στο website σου, ώστε οι πελάτες να κλείνουν ραντεβού χωρίς τηλέφωνο.",
   },
-  price_booking_onetime: { en: "from €250 add-on",    el: "από €250 ως add-on" },
+  price_booking_onetime: { en: "from €250",           el: "από €250" },
   price_booking_note:    { en: "No hosting required",  el: "Χωρίς hosting"      },
 
   price_seo_name: { en: "SEO & Maintenance", el: "SEO & Συντήρηση" },
@@ -294,40 +300,46 @@ export const i18n = {
 
   // APPROACH
   approach_title: { en: "Approach",  el: "Προσέγγιση" },
-  approach_hint:  { en: "How we work", el: "Πώς δουλεύουμε" },
+  approach_hint: {
+    en: "How I work",
+    el: "Πώς δουλεύω",
+  },
 
-  approach1_name: { en: "Understand your needs", el: "Καταλαβαίνουμε τις ανάγκες σου" },
+  approach1_name: {
+    en: "Understand your needs",
+    el: "Καταλαβαίνω τις ανάγκες σου",
+  },
   approach1_desc: {
-    en: "We define your goals, your audience and what your website needs to achieve.",
-    el: "Ορίζουμε τους στόχους σου, το κοινό σου και τι πρέπει να πετύχει το website σου.",
+    en: "I define your goals, your audience and what your website needs to achieve.",
+    el: "Ορίζω τους στόχους σου, το κοινό σου και τι πρέπει να πετύχει το website σου.",
   },
 
-  approach2_name: { en: "Design & build",           el: "Σχεδιάζουμε & κατασκευάζουμε"       },
+  approach2_name: {
+    en: "Design & build",
+    el: "Σχεδιάζω & κατασκευάζω",
+  },
   approach2_desc: {
-    en: "We create a clean, modern website tailored to your brand, with strong structure and fast performance.",
-    el: "Δημιουργούμε ένα καθαρό, σύγχρονο website προσαρμοσμένο στο brand σου, με δυνατή δομή και γρήγορη απόδοση.",
+    en: "I create a clean, modern website tailored to your brand, with strong structure and fast performance.",
+    el: "Δημιουργώ ένα καθαρό, σύγχρονο website προσαρμοσμένο στο brand σου, με δυνατή δομή και γρήγορη απόδοση.",
   },
 
-  approach3_name: { en: "Launch & improve",          el: "Λανσάρουμε & βελτιώνουμε"          },
+  approach3_name: {
+    en: "Launch & improve",
+    el: "Λανσάρω & βελτιώνω",
+  },
   approach3_desc: {
-    en: "We go live with clarity, then refine where needed so the site keeps working for your business.",
-    el: "Ανεβαίνουμε online με σαφήνεια, και μετά βελτιώνουμε όπου χρειάζεται ώστε το site να συνεχίζει να δουλεύει για την επιχείρησή σου.",
+    en: "I take your site live, then refine it where needed so it keeps working for your business.",
+    el: "Ανεβάζω το site online και μετά βελτιώνω όπου χρειάζεται, ώστε να συνεχίζει να δουλεύει για την επιχείρησή σου.",
   },
 
   // CONTACT
-  contact_title:  { en: "Contact",              el: "Επικοινωνία"    },
-  contact_hint:   { en: "Start your project",   el: "Ξεκίνα το project σου" },
-  contact_kicker: {
-    en: "Let's build your website",
-    el: "Ας χτίσουμε το website σου",
-  },
   contact_h: {
     en: "Need a website that works for your business?",
     el: "Χρειάζεσαι ένα website που δουλεύει για την επιχείρησή σου;",
   },
   contact_sub: {
-    en: "Tell us about your project. We'll reply within 24 hours with the next steps.",
-    el: "Πες μας για το project σου. Θα απαντήσουμε εντός 24 ωρών με τα επόμενα βήματα.",
+    en: "Tell me about your project. I'll reply within 24 hours with the next steps.",
+    el: "Πες μου για το project σου. Θα απαντήσω εντός 24 ωρών με τα επόμενα βήματα.",
   },
 
   // FORM
@@ -344,15 +356,11 @@ export const i18n = {
     en: "Websites, e-shops and booking tools for local businesses.",
     el: "Websites, e-shops και εργαλεία κρατήσεων για τοπικές επιχειρήσεις.",
   },
-  footer_also: { en: "See also:", el: "Δείτε επίσης:" },
+  footer_also: { en: "See also:", el: "Δες επίσης:" },
   footer_contact_title: { en: "Contact", el: "Επικοινωνία" },
   footer_rights: {
     en: "MANOS BALOTIS - ALL RIGHTS RESERVED",
     el: "MANOS BALOTIS - ΟΛΑ ΤΑ ΔΙΚΑΙΩΜΑΤΑ ΚΑΤΟΧΥΡΩΜΕΝΑ",
-  },
-  footer_credit: {
-    en: "Designed and Developed (Obviously) by me! :p",
-    el: "Σχεδιάστηκε και αναπτύχθηκε (προφανώς) από εμένα! :p",
   },
   footer_nav_title:      { en: "Navigate", el: "Πλοήγηση" },
   footer_products_title: { en: "Products", el: "Προϊόντα"  },
@@ -367,8 +375,8 @@ export const i18n = {
   },
   pp_h1: { en: "Privacy Policy", el: "Πολιτική Απορρήτου" },
   pp_updated: {
-    en: "Last updated: 28 July 2026",
-    el: "Τελευταία ενημέρωση: 28 Ιουλίου 2026",
+    en: "Last updated: 24 December 2026",
+    el: "Τελευταία ενημέρωση: 24 Δεκεμβρίου 2026",
   },
   pp_intro: {
     en: "This website is a personal business site. It collects as little personal data as possible: only what you choose to send me through the contact form. This page explains what is collected, why, and what rights you have over it.",
@@ -382,6 +390,8 @@ export const i18n = {
     el: "Υπεύθυνος επεξεργασίας για τα προσωπικά δεδομένα που περιγράφονται εδώ είναι:",
   },
   pp_controller_label_name:  { en: "Name",     el: "Ονοματεπώνυμο" },
+  pp_controller_label_vat:   { en: "VAT number (ΑΦΜ)",            el: "ΑΦΜ"      },
+  pp_controller_label_gemi:  { en: "Business registry no. (ΓΕΜΗ)", el: "Αρ. ΓΕΜΗ" },
   pp_controller_label_email: { en: "Email",    el: "Email"          },
   pp_controller_label_site:  { en: "Website",  el: "Website"        },
   pp_controller_name: {
@@ -425,6 +435,11 @@ export const i18n = {
   pp_processing_hosting: {
     en: "The site is hosted on Cloudflare Pages. As the hosting provider, Cloudflare processes technical connection data (such as IP address and browser user agent) in order to serve the pages and protect the site against abuse. I do not have access to that data as an identifiable record of you.",
     el: "Ο ιστότοπος φιλοξενείται στο Cloudflare Pages. Ως πάροχος φιλοξενίας, η Cloudflare επεξεργάζεται τεχνικά δεδομένα σύνδεσης (όπως διεύθυνση IP και user agent του browser) για να εξυπηρετήσει τις σελίδες και να προστατεύσει τον ιστότοπο από κακόβουλη χρήση. Δεν έχω πρόσβαση σε αυτά τα δεδομένα ως ταυτοποιήσιμη εγγραφή για εσένα.",
+  },
+
+  pp_processing_thirdparty: {
+    en: "The site loads its fonts from Google Fonts and, on the home page, the contact form library from jsDelivr. When your browser requests these files, those providers receive technical data such as your IP address and browser user agent.",
+    el: "Ο ιστότοπος φορτώνει τις γραμματοσειρές του από το Google Fonts και, στην αρχική σελίδα, τη βιβλιοθήκη της φόρμας επικοινωνίας από το jsDelivr. Όταν ο browser σου ζητά αυτά τα αρχεία, οι πάροχοι αυτοί λαμβάνουν τεχνικά δεδομένα, όπως τη διεύθυνση IP και τον user agent.",
   },
 
   // 4. Purpose & legal basis
@@ -582,7 +597,8 @@ export function applyLang(lang){
 
 export function initLang(){
   const saved = localStorage.getItem("lang");
-  const initial = (saved === "el" || saved === "en") ? saved : "en";
+  const initial = (saved === "el" || saved === "en") ? saved
+    : (navigator.language || "").toLowerCase().startsWith("el") ? "el" : "en";
   setCurrentLang(initial);
   applyLang(initial);
   requestAnimationFrame(() => typeHeroTitle());

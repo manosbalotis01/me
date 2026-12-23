@@ -23,7 +23,7 @@
 .svc-desc{ color: var(--muted); font-family: var(--sans); line-height: 1.7; max-width: 62ch; }
 .svc-tag{
   color: var(--muted);
-  font: 700 11px/1 var(--mono);
+  font: 700 12px/1 var(--mono);
   letter-spacing: .12em;
   text-transform: uppercase;
   text-align: right;
@@ -148,7 +148,7 @@ textarea{ height: 140px; resize: none; border-radius: 0; }
 }
 .footcol h3{
   margin: 0 0 2px;
-  font: 700 11px/1 var(--mono);
+  font: 700 12px/1 var(--mono);
   letter-spacing: .12em;
   color: var(--muted);
 }
@@ -186,7 +186,7 @@ textarea{ height: 140px; resize: none; border-radius: 0; }
   align-items: center;
   gap: 10px;
   margin-top: 4px;
-  font: 700 11px/1 var(--mono);
+  font: 700 12px/1 var(--mono);
   letter-spacing: .12em;
   text-transform: uppercase;
 }
@@ -207,7 +207,7 @@ textarea{ height: 140px; resize: none; border-radius: 0; }
 }
 .footsoon em{
   font-style: normal;
-  font-size: 10px;
+  font-size: 12px;
   text-transform: uppercase;
   letter-spacing: .12em;
   margin-left: 6px;
@@ -223,7 +223,6 @@ textarea{ height: 140px; resize: none; border-radius: 0; }
   gap: 12px;
   flex-wrap: wrap;
 }
-.footcredit{ text-transform: none; letter-spacing: .04em; }
 .footrow a{
   position: relative;
   color: var(--muted);
@@ -244,3 +243,13 @@ textarea{ height: 140px; resize: none; border-radius: 0; }
 .footrow a:hover{ color: var(--fg); }
 .footrow a:hover::after{ transform: scaleX(1); }
 
+
+/* Field validation */
+.field{ display:grid; gap: 6px; align-content: start; min-width: 0; }
+input, textarea{ border-color: var(--hairline); }
+input[aria-invalid="true"], textarea[aria-invalid="true"]{ border-color: var(--error); }
+.field-error{ color: var(--error); font: 600 13px/1.4 var(--sans); }
+.field-error:empty{ display:none; }
+
+/* Honeypot field: off-screen for people, still present for form-filling bots */
+.hp{ position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
