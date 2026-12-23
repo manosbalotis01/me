@@ -16,8 +16,7 @@ nav a::after{
 }
 
 .menu:hover,
-.toggle:hover,
-.nav-login.is-open .toggle--login{
+.toggle:hover{
   color: var(--accent-ink);
   border-color: var(--accent);
 }
@@ -197,3 +196,35 @@ html:not([data-theme="dark"]) .footalso img{ filter: brightness(.34) saturate(1.
   .section-head{ flex-wrap: wrap; row-gap: 8px; }
   .section-head .hint{ min-width: 0; white-space: normal; }
 }
+
+/* Form: visible labels, field borders that meet 3:1, privacy and direct contact */
+:root{ --field-border: rgba(28,22,15,.52); }
+html[data-theme="dark"]{ --field-border: rgba(245,239,231,.46); }
+input, textarea, input:hover, textarea:hover{ border-color: var(--field-border); }
+input[aria-invalid="true"], textarea[aria-invalid="true"]{ border-color: var(--error); }
+.field-label{ font: 700 12px/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.form-privacy, .contact-direct{ margin: 0; color: var(--muted); font: 500 13px/1.6 var(--sans); }
+.form-privacy a, .contact-direct a{ color: var(--fg); text-decoration: underline; text-underline-offset: 3px; }
+.contact-direct{ margin-top: 14px; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.contact-direct a{ display: inline-block; min-height: 24px; }
+
+/* One line per project */
+#work .work-note{ grid-column: 1 / -1; margin: 6px 0 0; color: var(--muted); font: 500 14px/1.5 var(--sans); }
+
+/* Phone-only controls */
+.work-counter, .addons-toggle{ display: none; }
+@media (max-width: 640px){
+  .work-counter{ display: block; text-align: center; color: var(--muted); font: 700 12px/1 var(--mono); letter-spacing: .12em; }
+  html:not(.no-js) .addons-toggle{ display: inline-flex; }
+  html:not(.no-js) #addonsGrid:not(.is-open){ display: none; }
+  .addons-toggle{ margin-bottom: 12px; }
+}
+
+/* The work panel grows with its cards instead of clipping the heading */
+@media (min-width: 980px){
+  #work > .container{ height: auto; min-height: calc(100svh - 58px); }
+}
+
+/* Hero caret: an underscore, like the brand cursor */
+.type-caret{ width: auto; height: auto; margin-left: 2px; background: none; vertical-align: baseline; }
+.type-caret::after{ content: "_"; }

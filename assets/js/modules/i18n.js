@@ -60,7 +60,6 @@ export const i18n = {
   nav_pricing:  { en: "Pricing",   el: "Τιμές"        },
   nav_approach: { en: "Approach",  el: "Προσέγγιση"  },
   nav_contact:  { en: "Contact",   el: "Επικοινωνία" },
-  nav_login:    { en: "Login",     el: "Σύνδεση"      },
 
   // HERO
   hero_kicker: {
@@ -85,26 +84,32 @@ export const i18n = {
     el: "Ας χτίσουμε το website σου <span class=\"arrow\" aria-hidden=\"true\">↘</span>",
   },
 
-  meta_focus: { en: "Focus", el: "Focus" },
+  meta_focus: { en: "Focus", el: "Εστίαση" },
   meta_based: { en: "Based", el: "Βάση"    },
   meta_focus_val: {
     en: "Business websites • Portfolio sites • e-shops • Custom web tools",
     el: "Websites επιχειρήσεων • Portfolio • E-shops • Custom Web εργαλεία",
   },
   meta_based_val: {
-    en: "Greece (remote friendly)",
-    el: "Ελλάδα (remote friendly)",
+    en: "Heraklion & Skyros, Greece (remote friendly)",
+    el: "Ηράκλειο & Σκύρος (και εξ αποστάσεως)",
   },
 
   // WORK
   work_title: { en: "Selected work",                    el: "Επιλεγμένα έργα"                          },
-  work_hint:  { en: "Real projects for real businesses", el: "Πραγματικά projects για πραγματικές επιχειρήσεις" },
+  work_hint:  { en: "Client work and my own apps", el: "Δουλειές πελατών και δικές μου εφαρμογές" },
 
   work_skyros_sub:    { en: "Woodcarving",        el: "Ξυλογλυπτική"        },
   work_evrixoron_sub: { en: "E-shop",             el: "Ηλεκτρονικό κατάστημα" },
   work_portfolio_sub: { en: "Designer portfolio", el: "Portfolio σχεδιαστή" },
   work_obol_sub:      { en: "Bills app",          el: "Εφαρμογή λογαριασμών" },
   work_barbas_sub:    { en: "Digital menu",       el: "Ψηφιακό μενού"       },
+
+  work_skyros_note:    { en: "Presents a Skyros woodcarving workshop and its work.", el: "Παρουσιάζει ένα εργαστήρι ξυλογλυπτικής στη Σκύρο και τη δουλειά του." },
+  work_evrixoron_note: { en: "An online shop that brings two crafts under one roof.", el: "Ηλεκτρονικό κατάστημα που στεγάζει δύο τέχνες μαζί." },
+  work_portfolio_note: { en: "A portfolio that puts the designer’s work front and centre.", el: "Portfolio που βάζει τη δουλειά του σχεδιαστή σε πρώτο πλάνο." },
+  work_obol_note:      { en: "My own app for keeping track of bills and due dates.", el: "Δική μου εφαρμογή για λογαριασμούς και προθεσμίες πληρωμής." },
+  work_barbas_note:    { en: "A menu guests open on their phone, with nothing to print.", el: "Μενού που ανοίγει στο κινητό του πελάτη, χωρίς εκτυπώσεις." },
 
   // PRODUCTS
   products_title: { en: "Products",              el: "Προϊόντα"                          },
@@ -271,8 +276,8 @@ export const i18n = {
 
   price_booking_name: { en: "Booking system", el: "Σύστημα κρατήσεων" },
   price_booking_desc: {
-    en: "Online booking/reservations system powered by <span class=\"inline-brand\"><span class=\"prompt\" aria-hidden=\"true\">&gt;</span>Ora<span class=\"cursor\" aria-hidden=\"true\">_</span></span> and integrated into your website, so clients can book without a phone call.",
-    el: "Σύστημα online κρατήσεων με τη χρήση του <span class=\"inline-brand\"><span class=\"prompt\" aria-hidden=\"true\">&gt;</span>Ora<span class=\"cursor\" aria-hidden=\"true\">_</span></span>, ενσωματωμένο στο website σου, ώστε οι πελάτες να κλείνουν ραντεβού χωρίς τηλέφωνο.",
+    en: "Online booking/reservations system integrated into your website, so clients can book without a phone call.",
+    el: "Σύστημα online κρατήσεων ενσωματωμένο στο website σου, ώστε οι πελάτες να κλείνουν ραντεβού χωρίς τηλέφωνο.",
   },
   price_booking_onetime: { en: "from €250",           el: "από €250" },
   price_booking_note:    { en: "No hosting required",  el: "Χωρίς hosting"      },
@@ -343,6 +348,11 @@ export const i18n = {
   },
 
   // FORM
+  form_privacy:   { en: "Your details are used only to reply to you.", el: "Τα στοιχεία σου χρησιμοποιούνται μόνο για να σου απαντήσω." },
+  contact_direct: { en: "Prefer to talk?", el: "Προτιμάς να μιλήσουμε;" },
+  footer_login:   { en: "Client login", el: "Σύνδεση πελατών" },
+  addons_show:    { en: "Show add-ons", el: "Δες τα add-ons" },
+  addons_hide:    { en: "Hide add-ons", el: "Κρύψε τα add-ons" },
   ph_name:    { en: "Your name",       el: "Το όνομά σου" },
   ph_email:   { en: "Email",           el: "Email"         },
   ph_message: { en: "What do you need?", el: "Τι χρειάζεσαι;" },
