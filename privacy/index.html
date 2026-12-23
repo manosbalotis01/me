@@ -7,9 +7,18 @@
   <link rel="icon" type="image/png" href="../assets/images/logo.png" />
   <link rel="apple-touch-icon" href="../assets/images/logo.png" />
   <title data-i18n="privacy_title">Privacy Policy | Manos Balotis</title>
-  <meta name="description"
+  <meta name="description" data-i18n-content="pp_meta_description"
     content="How manosbalotis.com handles personal data: what the contact form collects, how it is processed, how long it is kept and your rights under the GDPR." />
   <link rel="canonical" href="https://manosbalotis.com/privacy/" />
+  <link rel="alternate" hreflang="el" href="https://manosbalotis.com/el/privacy/" />
+  <link rel="alternate" hreflang="en" href="https://manosbalotis.com/privacy/" />
+  <link rel="alternate" hreflang="x-default" href="https://manosbalotis.com/privacy/" />
+  <meta property="og:locale" content="en_US" data-i18n-content="og_locale" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://manosbalotis.com/privacy/" />
+  <meta property="og:title" content="Privacy Policy | Manos Balotis" data-i18n-content="privacy_title" />
+  <meta property="og:description" data-i18n-content="pp_meta_description" content="How manosbalotis.com handles personal data: what the contact form collects, how it is processed, how long it is kept and your rights under the GDPR." />
+  <meta property="og:image" content="https://manosbalotis.com/assets/images/og.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet"
@@ -42,9 +51,9 @@
         <a href="/#pricing" data-i18n="nav_pricing">Pricing</a>
         <a href="/#contact" data-i18n="nav_contact">Contact</a>
         <div class="nav-controls">
-          <button class="toggle" id="langToggle" type="button" aria-label="Toggle language">
-            <span class="label" id="langLabel" aria-hidden="true">EN</span>
-          </button>
+          <a class="toggle" id="langToggle" data-lang-link href="/el/privacy/" hreflang="el" aria-label="EL: Switch language to Greek">
+            <span class="label" id="langLabel" aria-hidden="true">EL</span>
+          </a>
           <button class="toggle" id="themeToggle" type="button" aria-label="Toggle theme">
             <span class="ico" id="themeIcon" aria-hidden="true">☼</span>
             <span class="label" id="themeLabel" data-i18n="theme_light">Light</span>
@@ -55,9 +64,9 @@
       <div class="backdrop" id="navBackdrop" hidden></div>
 
       <div class="rightnav">
-        <button class="toggle" id="langToggleDesktop" type="button" aria-label="Toggle language">
-          <span class="label" aria-hidden="true">EN</span>
-        </button>
+        <a class="toggle" id="langToggleDesktop" data-lang-link href="/el/privacy/" hreflang="el" aria-label="EL: Switch language to Greek">
+          <span class="label" aria-hidden="true">EL</span>
+        </a>
         <button class="toggle" id="themeToggleDesktop" type="button" aria-label="Toggle theme">
           <span class="ico" aria-hidden="true">☼</span>
         </button>

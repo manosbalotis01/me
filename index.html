@@ -7,13 +7,17 @@
   <link rel="icon" type="image/png" href="assets/images/logo.png" />
   <link rel="apple-touch-icon" href="assets/images/logo.png" />
   <title data-i18n="title">Web Solutions — Websites, Portfolios, e-shops and custom applications | Manos Balotis</title>
-  <meta name="description"
+  <meta name="description" data-i18n-content="meta_description"
     content="I build modern business websites and help you get found on Google. Clean design, fast performance and real results." />
   <link rel="canonical" href="https://manosbalotis.com/" />
+  <link rel="alternate" hreflang="el" href="https://manosbalotis.com/el/" />
+  <link rel="alternate" hreflang="en" href="https://manosbalotis.com/" />
+  <link rel="alternate" hreflang="x-default" href="https://manosbalotis.com/" />
+  <meta property="og:locale" content="en_US" data-i18n-content="og_locale" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://manosbalotis.com/" />
-  <meta property="og:title" content="Manos Balotis — Websites, portfolios, e-shops and custom applications" />
-  <meta property="og:description" content="I build modern business websites and help you get found on Google. Clean design, fast performance and real results." />
+  <meta property="og:title" data-i18n-content="og_title" content="Manos Balotis — Websites, portfolios, e-shops and custom applications" />
+  <meta property="og:description" data-i18n-content="meta_description" content="I build modern business websites and help you get found on Google. Clean design, fast performance and real results." />
   <meta property="og:image" content="https://manosbalotis.com/assets/images/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -54,9 +58,9 @@
         <a href="#contact" data-nav data-i18n="nav_contact">Contact</a>
 
         <div class="nav-controls">
-          <button class="toggle" id="langToggle" type="button" aria-label="Toggle language">
-            <span class="label" id="langLabel" aria-hidden="true">EN</span>
-          </button>
+          <a class="toggle" id="langToggle" data-lang-link href="/el/" hreflang="el" aria-label="EL: Switch language to Greek">
+            <span class="label" id="langLabel" aria-hidden="true">EL</span>
+          </a>
           <button class="toggle" id="themeToggle" type="button" aria-label="Toggle theme">
             <span class="ico" id="themeIcon" aria-hidden="true">☼</span>
             <span class="label" id="themeLabel" data-i18n="theme_light">Light</span>
@@ -67,9 +71,9 @@
       <div class="backdrop" id="navBackdrop" hidden></div>
 
       <div class="rightnav">
-        <button class="toggle" id="langToggleDesktop" type="button" aria-label="Toggle language">
-          <span class="label" aria-hidden="true">EN</span>
-        </button>
+        <a class="toggle" id="langToggleDesktop" data-lang-link href="/el/" hreflang="el" aria-label="EL: Switch language to Greek">
+          <span class="label" aria-hidden="true">EL</span>
+        </a>
         <button class="toggle" id="themeToggleDesktop" type="button" aria-label="Toggle theme">
           <span class="ico" aria-hidden="true">☼</span>
         </button>
@@ -252,7 +256,7 @@
             <div class="product-actions">
               <button class="product-login--soon" type="button" disabled aria-label="Log in — soon (Ora, coming soon)" data-i18n-aria="aria_ora_login"
                 data-i18n="ora_login">Log in — soon</button>
-              <span class="product-login-note" data-i18n="ora_login_note">Want early access? Get in touch.</span>
+              <span class="product-login-note" data-i18n="ora_login_note" data-i18n-html>Want early access? <a href="#contact">Get in touch</a>.</span>
             </div>
           </div>
 
@@ -273,7 +277,7 @@
             <div class="product-actions">
               <button class="product-login--soon" type="button" disabled aria-label="Log in — soon (Pinakas, coming soon)" data-i18n-aria="aria_pinakas_login"
                 data-i18n="pinakas_login">Log in — soon</button>
-              <span class="product-login-note" data-i18n="pinakas_login_note">Want early access? Get in touch.</span>
+              <span class="product-login-note" data-i18n="pinakas_login_note" data-i18n-html>Want early access? <a href="#contact">Get in touch</a>.</span>
             </div>
           </div>
 

@@ -1,9 +1,25 @@
-import { currentLang, setCurrentLang } from "./state.js";
+import { currentLang } from "./state.js";
 import { typeHeroTitle } from "./heroTypewriter.js";
 
 export const i18n = {
 
   // HEAD
+  og_locale: {
+    en: "en_US",
+    el: "el_GR",
+  },
+  meta_description: {
+    en: "I build modern business websites and help you get found on Google. Clean design, fast performance and real results.",
+    el: "Φτιάχνω σύγχρονα websites για επιχειρήσεις και σε βοηθάω να σε βρίσκουν στη Google. Καθαρός σχεδιασμός, ταχύτητα και πραγματικά αποτελέσματα.",
+  },
+  og_title: {
+    en: "Manos Balotis — Websites, portfolios, e-shops and custom applications",
+    el: "Manos Balotis — Websites, portfolios, e-shops και custom εφαρμογές",
+  },
+  pp_meta_description: {
+    en: "How manosbalotis.com handles personal data: what the contact form collects, how it is processed, how long it is kept and your rights under the GDPR.",
+    el: "Πώς διαχειρίζεται το manosbalotis.com τα προσωπικά δεδομένα: τι συλλέγει η φόρμα επικοινωνίας, πώς επεξεργάζονται, πόσο διατηρούνται και ποια δικαιώματα έχεις βάσει του GDPR.",
+  },
   title: {
     en: "Web Solutions — Websites, Portfolios, e-shops and custom applications | Manos Balotis",
     el: "Web Solutions — Websites, Portfolios, e-shops και custom εφαρμογές | Manos Balotis",
@@ -170,19 +186,19 @@ export const i18n = {
   pinakas_tag3: { en: "For restaurants",   el: "Για εστιατόρια"      },
   ora_login: { en: "Log in — soon", el: "Σύνδεση — σύντομα" },
   ora_login_note: {
-    en: "Want early access? Get in touch.",
-    el: "Θες πρόωρη πρόσβαση; Επικοινώνησε.",
+    en: "Want early access? <a href=\"#contact\">Get in touch</a>.",
+    el: "Θες πρόωρη πρόσβαση; <a href=\"#contact\">Επικοινώνησε</a>.",
   },
 
   pinakas_login: { en: "Log in — soon", el: "Σύνδεση — σύντομα" },
   pinakas_login_note: {
-    en: "Want early access? Get in touch.",
-    el: "Θες πρόωρη πρόσβαση; Επικοινώνησε.",
+    en: "Want early access? <a href=\"#contact\">Get in touch</a>.",
+    el: "Θες πρόωρη πρόσβαση; <a href=\"#contact\">Επικοινώνησε</a>.",
   },
 
   // SERVICES
   services_title: { en: "Services",    el: "Υπηρεσίες"  },
-  services_hint:  { en: "Clear scope", el: "Καθαρό scope" },
+  services_hint:  { en: "Clear scope", el: "Ξεκάθαρες υπηρεσίες" },
 
   svc1_name: { en: "Website design & development",  el: "Σχεδιασμός & ανάπτυξη website"           },
   svc1_desc: {
@@ -606,23 +622,13 @@ export function applyLang(lang){
 }
 
 export function initLang(){
-  const saved = localStorage.getItem("lang");
-  const initial = (saved === "el" || saved === "en") ? saved
-    : (navigator.language || "").toLowerCase().startsWith("el") ? "el" : "en";
-  setCurrentLang(initial);
-  applyLang(initial);
+  applyLang(currentLang);
   requestAnimationFrame(() => typeHeroTitle());
 
-  const toggleBtns = document.querySelectorAll("#langToggle, #langToggleDesktop");
-  toggleBtns.forEach(btn => {
-    btn.addEventListener("click", () => {
-      const next = currentLang === "el" ? "en" : "el";
-      setCurrentLang(next);
-      localStorage.setItem("lang", next);
-      applyLang(next);
-      const hero = document.getElementById("heroTitle");
-      if (hero) delete hero.dataset.typed;
-      requestAnimationFrame(() => typeHeroTitle());
-    });
+  // The EL/EN control is a link to the other version: carry the #section over
+  document.querySelectorAll("[data-lang-link]").forEach(link => {
+    const base = link.getAttribute("href");
+    const keepHash = () => link.setAttribute("href", base + location.hash);
+    ["pointerdown", "focus", "click", "contextmenu"].forEach(type => link.addEventListener(type, keepHash));
   });
 }

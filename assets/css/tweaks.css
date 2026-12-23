@@ -228,3 +228,41 @@ input[aria-invalid="true"], textarea[aria-invalid="true"]{ border-color: var(--e
 /* Hero caret: an underscore, like the brand cursor */
 .type-caret{ width: auto; height: auto; margin-left: 2px; background: none; vertical-align: baseline; }
 .type-caret::after{ content: "_"; }
+
+/* The language control is a link (/ <-> /el/) styled like the buttons around it */
+a.toggle{ justify-content: center; font-size: 13.3333px; letter-spacing: normal; }
+header nav.site-nav a.toggle{
+  position: static;
+  padding: 0;
+  border: 1px solid var(--hairline);
+  color: var(--muted);
+  letter-spacing: normal;
+  text-transform: none;
+}
+header nav.site-nav a.toggle:hover{ color: var(--fg); border-color: color-mix(in srgb, var(--fg) 30%, transparent); }
+header nav.site-nav a.toggle::after{ display: none; }
+
+/* "Read it in Greek" offer (English pages, Greek-language browsers) */
+.lang-banner{
+  position: fixed; left: 16px; bottom: 16px; z-index: 44;
+  display: flex; align-items: center; gap: 6px;
+  padding-left: 16px;
+  border: 1px solid var(--field-border); border-radius: var(--radius);
+  background: var(--bg); color: var(--fg);
+  font: 700 13px/1.4 var(--mono);
+}
+.lang-banner a{ padding: 12px 0; }
+.lang-banner button{ width: 44px; height: 44px; border: 0; background: none; color: var(--muted); font-size: 20px; cursor: pointer; }
+html.nav-open .lang-banner{ display: none; }
+
+.product-login-note a{ color: var(--fg); text-decoration: underline; text-underline-offset: 3px; display: inline-block; min-height: 24px; }
+
+/* Keep all five projects on one desktop screen */
+@media (min-width: 980px){
+  #work > .container{ padding-block: 16px; }
+  #work .section-head{ margin-bottom: 0; }
+  #work .work-grid{ gap: 14px 22px; margin-top: 14px; }
+  #work .work-image{ aspect-ratio: auto; height: clamp(96px, calc((100svh - 540px) / 2), 200px); }
+  #work .work-content{ padding: 10px 14px 12px; gap: 2px 10px; }
+  #work .work-note{ margin-top: 2px; }
+}
